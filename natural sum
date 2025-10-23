@@ -1,0 +1,12 @@
+import java.util.stream.*;
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc= new Scanner(System.in);
+		System.out.println("Enter a number for sum");
+		int n= sc.nextInt();
+		int sum=IntStream.rangeClosed(1,n).sum();
+		System.out.println(sum);
+	}
+}
